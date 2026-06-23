@@ -1,0 +1,790 @@
+{
+  "schema_version": 1,
+  "location_id": 5,
+  "location_name": "M1 ClassRoom",
+  "location_type": "indoor_room",
+  "campus_ref": null,
+  "anchors": [
+    {
+      "label": "E0",
+      "x": 0.0,
+      "y": 0.0,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "label": "E1",
+      "x": 6.0,
+      "y": 0.0,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "label": "E2",
+      "x": 6.0,
+      "y": 8.0,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "label": "E3",
+      "x": 0.0,
+      "y": 8.0,
+      "lat": null,
+      "lng": null
+    }
+  ],
+  "calibration_points": [
+    {
+      "label": "P002",
+      "x": 0.0,
+      "y": 1.5,
+      "lat": null,
+      "lng": null,
+      "point_type": "grid",
+      "samples": {
+        "E0": {
+          "mean": -50.46,
+          "std": 4.22,
+          "count": 60
+        },
+        "E1": {
+          "mean": -51.69,
+          "std": 2.72,
+          "count": 58
+        },
+        "E2": {
+          "mean": -51.76,
+          "std": 3.33,
+          "count": 60
+        },
+        "E3": {
+          "mean": -51.2,
+          "std": 4.23,
+          "count": 60
+        }
+      }
+    },
+    {
+      "label": "P003",
+      "x": 0.0,
+      "y": 3.0,
+      "lat": null,
+      "lng": null,
+      "point_type": "grid",
+      "samples": {
+        "E0": {
+          "mean": -54.18,
+          "std": 3.07,
+          "count": 60
+        },
+        "E1": {
+          "mean": -55.29,
+          "std": 2.2,
+          "count": 60
+        },
+        "E2": {
+          "mean": -54.36,
+          "std": 2.63,
+          "count": 60
+        },
+        "E3": {
+          "mean": -54.41,
+          "std": 2.82,
+          "count": 60
+        }
+      }
+    },
+    {
+      "label": "P004",
+      "x": 0.0,
+      "y": 4.5,
+      "lat": null,
+      "lng": null,
+      "point_type": "grid",
+      "samples": {
+        "E0": {
+          "mean": -50.88,
+          "std": 2.15,
+          "count": 60
+        },
+        "E1": {
+          "mean": -51.92,
+          "std": 2.59,
+          "count": 60
+        },
+        "E2": {
+          "mean": -50.32,
+          "std": 1.66,
+          "count": 59
+        },
+        "E3": {
+          "mean": -52.09,
+          "std": 1.58,
+          "count": 60
+        }
+      }
+    },
+    {
+      "label": "P005",
+      "x": 0.0,
+      "y": 6.0,
+      "lat": null,
+      "lng": null,
+      "point_type": "grid",
+      "samples": {
+        "E0": {
+          "mean": -56.74,
+          "std": 3.89,
+          "count": 60
+        },
+        "E1": {
+          "mean": -55.99,
+          "std": 3.93,
+          "count": 60
+        },
+        "E2": {
+          "mean": -56.5,
+          "std": 3.54,
+          "count": 60
+        },
+        "E3": {
+          "mean": -56.47,
+          "std": 3.79,
+          "count": 60
+        }
+      }
+    },
+    {
+      "label": "P006",
+      "x": 0.0,
+      "y": 7.5,
+      "lat": null,
+      "lng": null,
+      "point_type": "grid",
+      "samples": {
+        "E0": {
+          "mean": -53.54,
+          "std": 3.68,
+          "count": 60
+        },
+        "E1": {
+          "mean": -54.03,
+          "std": 4.54,
+          "count": 60
+        },
+        "E2": {
+          "mean": -55.82,
+          "std": 4.63,
+          "count": 60
+        },
+        "E3": {
+          "mean": -55.39,
+          "std": 4.08,
+          "count": 60
+        }
+      }
+    },
+    {
+      "label": "P008",
+      "x": 1.5,
+      "y": 1.5,
+      "lat": null,
+      "lng": null,
+      "point_type": "grid",
+      "samples": {
+        "E0": {
+          "mean": -58.86,
+          "std": 1.47,
+          "count": 60
+        },
+        "E1": {
+          "mean": -58.17,
+          "std": 1.31,
+          "count": 60
+        },
+        "E2": {
+          "mean": -57.86,
+          "std": 1.54,
+          "count": 60
+        },
+        "E3": {
+          "mean": -60.18,
+          "std": 1.22,
+          "count": 60
+        }
+      }
+    },
+    {
+      "label": "P009",
+      "x": 1.5,
+      "y": 3.0,
+      "lat": null,
+      "lng": null,
+      "point_type": "grid",
+      "samples": {
+        "E0": {
+          "mean": -61.88,
+          "std": 1.85,
+          "count": 60
+        },
+        "E1": {
+          "mean": -58.95,
+          "std": 2.86,
+          "count": 60
+        },
+        "E2": {
+          "mean": -60.83,
+          "std": 3.27,
+          "count": 60
+        },
+        "E3": {
+          "mean": -59.15,
+          "std": 2.13,
+          "count": 56
+        }
+      }
+    },
+    {
+      "label": "P010",
+      "x": 1.5,
+      "y": 4.5,
+      "lat": null,
+      "lng": null,
+      "point_type": "grid",
+      "samples": {
+        "E0": {
+          "mean": -54.31,
+          "std": 3.05,
+          "count": 60
+        },
+        "E1": {
+          "mean": -54.88,
+          "std": 3.07,
+          "count": 60
+        },
+        "E2": {
+          "mean": -54.58,
+          "std": 3.37,
+          "count": 60
+        },
+        "E3": {
+          "mean": -53.3,
+          "std": 2.82,
+          "count": 60
+        }
+      }
+    },
+    {
+      "label": "P011",
+      "x": 1.5,
+      "y": 6.0,
+      "lat": null,
+      "lng": null,
+      "point_type": "grid",
+      "samples": {
+        "E0": {
+          "mean": -53.18,
+          "std": 2.33,
+          "count": 60
+        },
+        "E1": {
+          "mean": -51.1,
+          "std": 0.98,
+          "count": 60
+        },
+        "E2": {
+          "mean": -51.85,
+          "std": 1.46,
+          "count": 60
+        },
+        "E3": {
+          "mean": -52.28,
+          "std": 1.37,
+          "count": 60
+        }
+      }
+    },
+    {
+      "label": "P012",
+      "x": 1.5,
+      "y": 7.5,
+      "lat": null,
+      "lng": null,
+      "point_type": "grid",
+      "samples": {
+        "E0": {
+          "mean": -57.07,
+          "std": 2.01,
+          "count": 60
+        },
+        "E1": {
+          "mean": -56.74,
+          "std": 3.14,
+          "count": 60
+        },
+        "E2": {
+          "mean": -57.1,
+          "std": 2.33,
+          "count": 60
+        },
+        "E3": {
+          "mean": -56.29,
+          "std": 1.64,
+          "count": 59
+        }
+      }
+    },
+    {
+      "label": "P014",
+      "x": 3.0,
+      "y": 1.5,
+      "lat": null,
+      "lng": null,
+      "point_type": "grid",
+      "samples": {
+        "E0": {
+          "mean": -47.31,
+          "std": 2.85,
+          "count": 60
+        },
+        "E1": {
+          "mean": -49.99,
+          "std": 3.05,
+          "count": 59
+        },
+        "E2": {
+          "mean": -47.86,
+          "std": 3.74,
+          "count": 60
+        },
+        "E3": {
+          "mean": -47.55,
+          "std": 2.92,
+          "count": 60
+        }
+      }
+    },
+    {
+      "label": "P015",
+      "x": 3.0,
+      "y": 3.0,
+      "lat": null,
+      "lng": null,
+      "point_type": "grid",
+      "samples": {
+        "E0": {
+          "mean": -51.13,
+          "std": 2.38,
+          "count": 60
+        },
+        "E1": {
+          "mean": -52.61,
+          "std": 3.41,
+          "count": 59
+        },
+        "E2": {
+          "mean": -51.97,
+          "std": 3.3,
+          "count": 60
+        },
+        "E3": {
+          "mean": -52.88,
+          "std": 2.16,
+          "count": 60
+        }
+      }
+    },
+    {
+      "label": "P016",
+      "x": 3.0,
+      "y": 4.5,
+      "lat": null,
+      "lng": null,
+      "point_type": "grid",
+      "samples": {
+        "E0": {
+          "mean": -55.64,
+          "std": 1.77,
+          "count": 60
+        },
+        "E1": {
+          "mean": -55.71,
+          "std": 1.79,
+          "count": 60
+        },
+        "E2": {
+          "mean": -56.13,
+          "std": 1.24,
+          "count": 60
+        },
+        "E3": {
+          "mean": -56.38,
+          "std": 0.85,
+          "count": 60
+        }
+      }
+    },
+    {
+      "label": "P017",
+      "x": 3.0,
+      "y": 6.0,
+      "lat": null,
+      "lng": null,
+      "point_type": "grid",
+      "samples": {
+        "E0": {
+          "mean": -60.4,
+          "std": 1.81,
+          "count": 60
+        },
+        "E1": {
+          "mean": -58.83,
+          "std": 1.14,
+          "count": 59
+        },
+        "E2": {
+          "mean": -58.57,
+          "std": 2.32,
+          "count": 59
+        },
+        "E3": {
+          "mean": -58.85,
+          "std": 1.19,
+          "count": 57
+        }
+      }
+    },
+    {
+      "label": "P018",
+      "x": 3.0,
+      "y": 7.5,
+      "lat": null,
+      "lng": null,
+      "point_type": "grid",
+      "samples": {
+        "E0": {
+          "mean": -56.43,
+          "std": 1.5,
+          "count": 60
+        },
+        "E1": {
+          "mean": -56.01,
+          "std": 1.57,
+          "count": 60
+        },
+        "E2": {
+          "mean": -54.38,
+          "std": 2.03,
+          "count": 60
+        },
+        "E3": {
+          "mean": -55.92,
+          "std": 2.13,
+          "count": 60
+        }
+      }
+    },
+    {
+      "label": "P020",
+      "x": 4.5,
+      "y": 1.5,
+      "lat": null,
+      "lng": null,
+      "point_type": "grid",
+      "samples": {
+        "E0": {
+          "mean": -52.08,
+          "std": 2.13,
+          "count": 60
+        },
+        "E1": {
+          "mean": -53.9,
+          "std": 2.89,
+          "count": 60
+        },
+        "E2": {
+          "mean": -51.62,
+          "std": 1.58,
+          "count": 60
+        },
+        "E3": {
+          "mean": -50.61,
+          "std": 1.64,
+          "count": 60
+        }
+      }
+    },
+    {
+      "label": "P021",
+      "x": 4.5,
+      "y": 3.0,
+      "lat": null,
+      "lng": null,
+      "point_type": "grid",
+      "samples": {
+        "E0": {
+          "mean": -53.95,
+          "std": 3.36,
+          "count": 60
+        },
+        "E1": {
+          "mean": -54.32,
+          "std": 2.46,
+          "count": 53
+        },
+        "E2": {
+          "mean": -55.48,
+          "std": 2.64,
+          "count": 59
+        },
+        "E3": {
+          "mean": -52.48,
+          "std": 2.11,
+          "count": 60
+        }
+      }
+    },
+    {
+      "label": "P022",
+      "x": 4.5,
+      "y": 4.5,
+      "lat": null,
+      "lng": null,
+      "point_type": "grid",
+      "samples": {
+        "E0": {
+          "mean": -60.97,
+          "std": 1.36,
+          "count": 60
+        },
+        "E1": {
+          "mean": -59.12,
+          "std": 0.75,
+          "count": 60
+        },
+        "E2": {
+          "mean": -59.82,
+          "std": 1.24,
+          "count": 59
+        },
+        "E3": {
+          "mean": -60.09,
+          "std": 1.85,
+          "count": 60
+        }
+      }
+    },
+    {
+      "label": "P023",
+      "x": 4.5,
+      "y": 6.0,
+      "lat": null,
+      "lng": null,
+      "point_type": "grid",
+      "samples": {
+        "E0": {
+          "mean": -57.84,
+          "std": 2.91,
+          "count": 60
+        },
+        "E1": {
+          "mean": -58.58,
+          "std": 4.13,
+          "count": 60
+        },
+        "E2": {
+          "mean": -58.52,
+          "std": 3.33,
+          "count": 60
+        },
+        "E3": {
+          "mean": -55.85,
+          "std": 3.89,
+          "count": 60
+        }
+      }
+    },
+    {
+      "label": "P024",
+      "x": 4.5,
+      "y": 7.5,
+      "lat": null,
+      "lng": null,
+      "point_type": "grid",
+      "samples": {
+        "E0": {
+          "mean": -62.23,
+          "std": 2.51,
+          "count": 60
+        },
+        "E1": {
+          "mean": -62.26,
+          "std": 1.37,
+          "count": 59
+        },
+        "E2": {
+          "mean": -61.05,
+          "std": 1.75,
+          "count": 60
+        },
+        "E3": {
+          "mean": -61.78,
+          "std": 2.13,
+          "count": 60
+        }
+      }
+    },
+    {
+      "label": "P026",
+      "x": 6.0,
+      "y": 1.5,
+      "lat": null,
+      "lng": null,
+      "point_type": "grid",
+      "samples": {
+        "E0": {
+          "mean": -58.14,
+          "std": 3.88,
+          "count": 60
+        },
+        "E1": {
+          "mean": -54.12,
+          "std": 3.14,
+          "count": 60
+        },
+        "E2": {
+          "mean": -56.16,
+          "std": 2.61,
+          "count": 60
+        },
+        "E3": {
+          "mean": -55.38,
+          "std": 3.07,
+          "count": 60
+        }
+      }
+    },
+    {
+      "label": "P027",
+      "x": 6.0,
+      "y": 3.0,
+      "lat": null,
+      "lng": null,
+      "point_type": "grid",
+      "samples": {
+        "E0": {
+          "mean": -54.84,
+          "std": 1.72,
+          "count": 60
+        },
+        "E1": {
+          "mean": -54.27,
+          "std": 1.22,
+          "count": 60
+        },
+        "E2": {
+          "mean": -54.09,
+          "std": 1.6,
+          "count": 60
+        },
+        "E3": {
+          "mean": -54.72,
+          "std": 2.82,
+          "count": 60
+        }
+      }
+    },
+    {
+      "label": "P028",
+      "x": 6.0,
+      "y": 4.5,
+      "lat": null,
+      "lng": null,
+      "point_type": "grid",
+      "samples": {
+        "E0": {
+          "mean": -60.87,
+          "std": 1.27,
+          "count": 60
+        },
+        "E1": {
+          "mean": -59.02,
+          "std": 2.05,
+          "count": 60
+        },
+        "E2": {
+          "mean": -61.38,
+          "std": 1.89,
+          "count": 60
+        },
+        "E3": {
+          "mean": -60.63,
+          "std": 2.88,
+          "count": 60
+        }
+      }
+    },
+    {
+      "label": "P029",
+      "x": 6.0,
+      "y": 6.0,
+      "lat": null,
+      "lng": null,
+      "point_type": "grid",
+      "samples": {
+        "E0": {
+          "mean": -61.89,
+          "std": 2.63,
+          "count": 60
+        },
+        "E1": {
+          "mean": -62.92,
+          "std": 2.05,
+          "count": 60
+        },
+        "E2": {
+          "mean": -61.02,
+          "std": 2.05,
+          "count": 60
+        },
+        "E3": {
+          "mean": -60.23,
+          "std": 2.72,
+          "count": 60
+        }
+      }
+    },
+    {
+      "label": "P030",
+      "x": 6.0,
+      "y": 7.5,
+      "lat": null,
+      "lng": null,
+      "point_type": "grid",
+      "samples": {
+        "E0": {
+          "mean": -56.87,
+          "std": 2.07,
+          "count": 60
+        },
+        "E1": {
+          "mean": -58.64,
+          "std": 1.27,
+          "count": 60
+        },
+        "E2": {
+          "mean": -57.22,
+          "std": 1.59,
+          "count": 59
+        },
+        "E3": {
+          "mean": -56.06,
+          "std": 2.03,
+          "count": 60
+        }
+      }
+    }
+  ],
+  "exported_at": "2026-06-01T10:07:21"
+}

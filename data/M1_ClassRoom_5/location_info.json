@@ -1,0 +1,39 @@
+{
+  "id": 5,
+  "name": "M1 ClassRoom",
+  "location_type": "indoor_room",
+  "width": 6.0,
+  "height": 8.0,
+  "grid_step": 1.5,
+  "campus_ref": null,
+  "anchors": [
+    {
+      "label": "E0",
+      "x": 0.0,
+      "y": 0.0,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "label": "E1",
+      "x": 6.0,
+      "y": 0.0,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "label": "E2",
+      "x": 6.0,
+      "y": 8.0,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "label": "E3",
+      "x": 0.0,
+      "y": 8.0,
+      "lat": null,
+      "lng": null
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "location_id": 4,
+    "location_name": "UFR STGI — Montbéliard",
+    "filename": "UFR STGI _ Montbéliard_4.json",
+    "points": 15,
+    "updated_at": "2026-06-01T14:03:29"
+  },
+  {
+    "location_id": 5,
+    "location_name": "M1 ClassRoom",
+    "filename": "M1 ClassRoom_5.json",
+    "points": 25,
+    "updated_at": "2026-06-01T10:07:21"
+  }
+]
