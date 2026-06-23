@@ -15,7 +15,7 @@
 - Cynthia AYETOLOU
 - Oumnia CHIOUIKH
 
-**Supervisor:** Prof. Philippe CANALDA — FEMTO-ST Institute (DISC)
+**Supervisor:** Prof. Philippe CANALDA - FEMTO-ST Institute (DISC)
 
 ---
 
